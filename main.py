@@ -76,5 +76,4 @@ scrollbar.config(command = listbox.yview)
 
 frame.pack(side = RIGHT)
 
-
 root.mainloop()
